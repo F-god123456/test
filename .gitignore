@@ -1,0 +1,32 @@
+# 编译产物
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.lst
+*.map
+*.sym
+*.out
+*.exe
+build/
+Debug/
+Release/
+
+# IDE 文件
+.vscode/
+.idea/
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.swp
+*.swo
+
+# 系统文件
+Thumbs.db
+*.bak
+*.~
+
+# 其他临时文件
+*.log
+*.tmp
